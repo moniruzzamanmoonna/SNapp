@@ -12,7 +12,7 @@ Saves every new lecture slide from your screen automatically. Free for Windows 1
 
 ## Features
 - **Automatic capture:** saves each new slide, cropped to the slide. Skips duplicates and pauses while a video plays.
-- **Auto Document Capture (new in 1.1.0):** while capturing, SNapp also saves the original PDF or PowerPoint file opened on this PC (PowerPoint, WPS, Acrobat, Chrome, Edge…) when Windows allows it. If it can't, the slides are captured from the screen as usual.
+- **Auto Document Capture (new in 1.1.0):** while capturing, SNapp also saves the original PDF or PowerPoint file opened on this PC (PowerPoint, WPS, Acrobat, Chrome, Edge…) when Windows allows it. If it can't, the slides are captured from the screen as usual. Optional (1.1.1): "Original file only" skips screen slides while that saved document is in front.
 - **Capture Now:** one click saves the current screen.
 - **Class schedule:** set your class times once, and capture starts and stops on its own.
 - **Phone remote:** scan a QR code to capture from your seat and see recent slides (local Wi-Fi only).
